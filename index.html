@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HWHL 21-Day Program — Disclaimer & Participant Consent</title>
+  <style>
+    :root {
+      --primary: #1b5e4a;
+      --primary-light: #e8f5f0;
+      --accent: #2e8b6d;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+      --bg: #f4f7f6;
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px 14px 48px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 14px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .header p {
+      font-size: 0.94rem;
+      opacity: 0.94;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    .content {
+      padding: 24px;
+    }
+
+    .section {
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section h2 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .section p, .section li {
+      font-size: 0.94rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .section ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .highlight-box {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .content {
+        padding: 18px;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 12px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    label .req {
+      color: #c92a2a;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="date"],
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(46, 139, 109, 0.14);
+    }
+
+    textarea {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .checkbox-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 14px 0 18px;
+      background: #f9fbfa;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .checkbox-item input[type="checkbox"] {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    button {
+      flex: 1;
+      min-width: 180px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    button:active {
+      transform: scale(0.99);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.93;
+    }
+
+    .btn-secondary {
+      background: #edf2f0;
+      color: var(--primary);
+      border: 1px solid var(--border);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 16px 24px 24px;
+      background: #fafcfb;
+      border-top: 1px solid var(--border);
+    }
+
+    .success-msg {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: #e6f4ea;
+      color: #137333;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      border: 1px solid #ceead6;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { box-shadow: none; border: none; }
+      .actions, .footer button { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Non-Medical Disclaimer & Participant Consent</h1>
+      <p>Healthy Weight Healthy Living (HWHL) — 21-Day Optimal Health Program</p>
+      <div class="badge">Facilitated by Coach Sudhir Sharma • Healthspan & Preventive Wellness Coach</div>
+    </div>
+
+    <div class="content">
+      <div class="section">
+        <h2>1. Non-Medical Disclaimer & Scope of Practice</h2>
+        <p>This 21-day community wellness program is strictly <strong>educational, informational, and habit-focused</strong>, designed to support healthspan and preventive wellness through daily lifestyle routines, balanced meal-structure education, Ayurvedic Prakriti/Shad Rasa concepts, breathwork, and gentle movement.</p>
+        <ul>
+          <li><strong>Not Medical Care:</strong> Coach Sudhir Sharma and the HWHL facilitation team are <strong>not</strong> licensed physicians, psychiatrists, clinical dietitians, or emergency medical providers. Nothing shared in sessions, workshops, guides, or messages constitutes medical advice, diagnosis, prescription, or treatment.</li>
+          <li><strong>No Coaching Fees:</strong> Participation in the HWHL 21-day community program carries no coaching fee. Any supplements, devices, or optional products discussed are separate from medical care.</li>
+          <li><strong>Consult Your Doctor:</strong> If you are pregnant or nursing, managing a chronic condition (e.g., diabetes, hypertension, thyroid, kidney, heart, or gastrointestinal disease), taking prescription medication, or recovering from surgery/injury, please consult your doctor before changing your diet, reset phases, or exercise intensity.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>2. Health Risk Assessment (HRA) & Physical Activity Notice</h2>
+        <ul>
+          <li><strong>Self-Paced Participation:</strong> Morning (~4:30 AM) and evening sessions include breathwork, meditation, and physical movement. Stop immediately if you feel dizziness, chest discomfort, shortness of breath, pain, or unusual fatigue.</li>
+          <li><strong>Screening Metrics:</strong> Body composition readings (such as Omron analyzer estimates) and Basal Metabolic Rate calculations (such as Mifflin-St Jeor) are <strong>general wellness estimates</strong>, not clinical diagnostics.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>3. Communication, Privacy & Community Guidelines</h2>
+        <div class="highlight-box">
+          Sessions and Health Buddies groups are community spaces. Please avoid sharing sensitive medical records or confidential personal data in public chats. Program guides, slides, and session recordings are for personal participant use only.
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>4. Participant Acknowledgment & Consent Form</h2>
+        <form id="consentForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Participant Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" placeholder="e.g., Thangjam Priya Devi" required />
+            </div>
+            <div class="form-group">
+              <label for="batchNo">Batch / Serial No.</label>
+              <input type="text" id="batchNo" placeholder="e.g., Batch 25 / #14" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp Number <span class="req">*</span></label>
+              <input type="tel" id="phone" placeholder="e.g., +91 98765 43210" required />
+            </div>
+            <div class="form-group">
+              <label for="emergency">Emergency Contact (Name & Phone) <span class="req">*</span></label>
+              <input type="text" id="emergency" placeholder="Name - Phone Number" required />
+            </div>
+            <div class="form-group full">
+              <label for="healthNotes">Key Health Notes / Medications (Optional)</label>
+              <textarea id="healthNotes" placeholder="List any allergies, injuries, or conditions your facilitator should keep in mind..."></textarea>
+            </div>
+            <div class="form-group">
+              <label for="signature">Typed Signature (Full Name) <span class="req">*</span></label>
+              <input type="text" id="signature" placeholder="Type your full name to sign" required />
+            </div>
+            <div class="form-group">
+              <label for="consentDate">Date <span class="req">*</span></label>
+              <input type="date" id="consentDate" required />
+            </div>
+          </div>
+
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" id="chk1" required />
+              <span>I have read and understood the <strong>Non-Medical Disclaimer & Scope of Practice</strong>.</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" id="chk2" required />
+              <span>I am voluntarily enrolling in the <strong>21-Day HWHL Program</strong> and take personal responsibility for my daily choices and safety.</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" id="chk3" required />
+              <span>I have disclosed relevant health conditions, allergies, or medications to my healthcare provider and, where appropriate, to my facilitator.</span>
+            </label>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn-primary">Submit & Send to WhatsApp</button>
+            <button type="button" class="btn-secondary" onclick="window.print()">Print / Save as PDF</button>
+          </div>
+
+          <div id="successMsg" class="success-msg">
+            Opening WhatsApp with your signed consent summary. If WhatsApp didn't open automatically, please check your pop-up blocker.
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer">
+      Facilitator Contact: <strong>Coach Sudhir Sharma</strong> — WhatsApp: +91 89742 92804
+    </div>
+  </div>
+
+  <script>
+    // Paste your deployed Google Apps Script Web App URL here:
+    const SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+
+    // Auto-fill today's date
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('consentDate').value = today;
+
+    document.getElementById('consentForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const successMsg = document.getElementById('successMsg');
+
+      const payload = {
+        fullName: document.getElementById('fullName').value.trim(),
+        batchNo: document.getElementById('batchNo').value.trim() || 'N/A',
+        phone: document.getElementById('phone').value.trim(),
+        emergency: document.getElementById('emergency').value.trim(),
+        healthNotes: document.getElementById('healthNotes').value.trim() || 'None reported',
+        signature: document.getElementById('signature').value.trim(),
+        consentDate: document.getElementById('consentDate').value
+      };
+
+      // Disable button while saving to Google Sheet
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Saving to records...';
+
+      // Save to Google Sheet (using no-cors to avoid browser CORS blocks on GitHub Pages)
+      if (SCRIPT_URL && SCRIPT_URL !== 'PASTE_YOUR_WEB_APP_URL_HERE') {
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+        } catch (err) {
+          console.error('Sheet sync error:', err);
+        }
+      }
+
+      // Build WhatsApp confirmation message
+      const message =
+        `*HWHL 21-Day Program — Consent Form*\n\n` +
+        `*Name:* ${payload.fullName}\n` +
+        `*Batch / Serial No.:* ${payload.batchNo}\n` +
+        `*Phone:* ${payload.phone}\n` +
+        `*Emergency Contact:* ${payload.emergency}\n` +
+        `*Health Notes:* ${payload.healthNotes}\n` +
+        `*Signed by:* ${payload.signature}\n` +
+        `*Date:* ${payload.consentDate}\n\n` +
+        `I confirm that I have read, understood, and agreed to the Non-Medical Disclaimer & Scope of Practice.`;
+
+      const whatsappUrl = `https://wa.me/918974292804?text=${encodeURIComponent(message)}`;
+
+      successMsg.style.display = 'block';
+      successMsg.textContent = 'Saved! Opening WhatsApp with your signed consent summary...';
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Submit & Send to WhatsApp';
+
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
