@@ -393,8 +393,7 @@
   </div>
 
   <script>
-    // Paste your deployed Google Apps Script Web App URL here:
-    const SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxya-eRsTliibm-UgolCcw4LLX2xasQby8oYMd6ph8qoXztfTQukDqunnZFkaoMZmjU/exec';
 
     // Auto-fill today's date
     const today = new Date().toISOString().split('T')[0];
@@ -416,25 +415,20 @@
         consentDate: document.getElementById('consentDate').value
       };
 
-      // Disable button while saving to Google Sheet
       submitBtn.disabled = true;
       submitBtn.textContent = 'Saving to records...';
 
-      // Save to Google Sheet (using no-cors to avoid browser CORS blocks on GitHub Pages)
-      if (SCRIPT_URL && SCRIPT_URL !== 'PASTE_YOUR_WEB_APP_URL_HERE') {
-        try {
-          await fetch(SCRIPT_URL, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify(payload)
-          });
-        } catch (err) {
-          console.error('Sheet sync error:', err);
-        }
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+      } catch (err) {
+        console.error('Sheet sync error:', err);
       }
 
-      // Build WhatsApp confirmation message
       const message =
         `*HWHL 21-Day Program — Consent Form*\n\n` +
         `*Name:* ${payload.fullName}\n` +
